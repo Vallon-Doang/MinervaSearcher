@@ -7,6 +7,11 @@
 !LICENSE
 !*.sh
 
+# Keep the torrents folder, but ignore its contents except the placeholder
+!torrents/
+torrents/*
+!torrents/.gitkeep
+
 # Explicitly ignore common clutter & downloads just in case
 *.torrent
 Downloads/
